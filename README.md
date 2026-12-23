@@ -16,7 +16,8 @@ Java 21 · Spring Boot 3.4.1 · Spring Data JPA · H2 · JUnit 5 + Mockito (Mock
 | GET | /api/scan/search/{domainName}?orderBy={col} | Filter + sort (200 / 400 on bad column) |
 
 ## Tests
-5 MockMvc unit tests: happy paths, 404s, 400 validation, sort-order check.
+
+MockMvc unit tests: happy paths, 404s, 400 validation, sort-order check.
 
 ## Run
 `mvn spring-boot:run` → http://localhost:8080
